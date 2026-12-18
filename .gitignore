@@ -1,0 +1,23 @@
+# Build output
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+.ninja_*
+
+# Qt Creator local settings
+*.user
+
+# Compiled files
+*.exe
+*.o
+*.obj
+*.dll
+
+# Generated image data and analysis
+check/*.raw
+analysis/*.txt
+analysis/*.csv
+
+# Temporary files
+temp_*.txt
