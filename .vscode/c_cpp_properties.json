@@ -5,14 +5,18 @@
             "includePath": [
                 "${workspaceFolder}/**",
                 "C:/Program Files (x86)/Microsoft SDKs/MPI/Include",
-                "C:/Program Files (x86)/Microsoft SDKs/MPI/Include/x64"
+                "C:/Program Files (x86)/Microsoft SDKs/MPI/Include/x64",
+                "D:\\Qt\\6.8.3\\mingw_64\\include",
+                "D:\\Qt\\6.8.3\\mingw_64\\include\\QtCore",
+                "D:\\Qt\\6.8.3\\mingw_64\\include\\QtWidgets",
+                "D:\\Qt\\6.8.3\\mingw_64\\include\\QtGui"
             ],
             "defines": [
                 "_DEBUG",
                 "UNICODE",
                 "_UNICODE"
             ],
-            "compilerPath": "C:/Program Files/mingw64/bin/g++.exe",
+            "compilerPath": "D:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe",
             "cppStandard": "c++17",
             "intelliSenseMode": "windows-gcc-x64"
         }

@@ -417,7 +417,7 @@ void MainWindow::on_runButton_clicked()
     QProcess seqProc;
     seqProc.setWorkingDirectory(buildPath);
     seqProc.start(QString("\"%1\"").arg(seqExeName));
-    seqProc.waitForFinished();
+    seqProc.waitForFinished(-1);
 
     QString seqOutput = seqProc.readAllStandardOutput();
     ui->outputLog->append(seqOutput);
@@ -515,7 +515,7 @@ void MainWindow::on_runButton_clicked()
         QProcess scaleProc;
         scaleProc.setWorkingDirectory(buildPath);
         scaleProc.start(scaleCmd);
-        scaleProc.waitForFinished();
+        scaleProc.waitForFinished(-1);
 
         double sTime = 0.0;
         if (tFile.open(QIODevice::ReadOnly)) {

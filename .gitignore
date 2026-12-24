@@ -21,3 +21,7 @@ analysis/*.csv
 
 # Temporary files
 temp_*.txt
+
+# Generated source files
+seq_generated.cpp
+par_generated.cpp
